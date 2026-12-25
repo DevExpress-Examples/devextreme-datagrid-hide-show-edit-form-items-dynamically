@@ -1,22 +1,21 @@
-import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
-import { DxDataGridModule, DxDataGridComponent, type DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
-import config from 'devextreme/core/config';
-
+import { Component, viewChild } from '@angular/core';
+import { DxDataGridModule, DxDataGridComponent, DxTextAreaModule } from 'devextreme-angular';
+import type { DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
 import type { DxFormTypes } from 'devextreme-angular/ui/form';
 import type { DxTextAreaTypes } from 'devextreme-angular/ui/text-area';
+import config from 'devextreme/core/config';
+
 import { DataService, type Employee, type State } from './data.service';
-import { DxTextAreaModule } from 'devextreme-angular/ui/text-area';
 
 @Component({
   imports: [DxDataGridModule, DxTextAreaModule],
   selector: 'app-root',
   templateUrl: './app.component.html',
   providers: [DataService],
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
-  @ViewChild(DxDataGridComponent) dataGrid!: DxDataGridComponent<Employee, number>;
+  readonly dataGrid = viewChild.required<DxDataGridComponent<Employee, number>>(DxDataGridComponent);
 
   dataSource: Employee[];
 
@@ -39,7 +38,7 @@ export class AppComponent {
 
   customizeItem = (item: DxFormTypes.Item): void => {
     if (this.isHomeAddressGroup(item)) {
-      const gridInstance = this.dataGrid.instance;
+      const gridInstance = this.dataGrid().instance;
       if (!gridInstance) return;
 
       const editing = gridInstance.option('editing');
