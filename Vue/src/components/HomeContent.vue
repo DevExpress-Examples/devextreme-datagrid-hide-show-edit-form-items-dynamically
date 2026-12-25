@@ -16,7 +16,7 @@ import { type DxTextAreaTypes } from 'devextreme-vue/text-area';
 import config from 'devextreme/core/config';
 import service, { type Employee } from '../data';
 import 'devextreme-vue/text-area';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 
 config({
   editorStylingMode: 'filled',
