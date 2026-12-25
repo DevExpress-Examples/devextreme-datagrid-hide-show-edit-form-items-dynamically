@@ -16,7 +16,7 @@ import type { TextAreaTypes } from 'devextreme-react/text-area';
 import service, { type Employee, type State } from './data';
 
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import 'devextreme-react/text-area';
 
 config({
