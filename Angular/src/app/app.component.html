@@ -20,35 +20,35 @@
         [height]="725"
       >
       </dxo-data-grid-popup>
-      <dxo-form [customizeItem]="customizeItem">
-        <dxi-item itemType="group" [colCount]="2" [colSpan]="2">
-          <dxi-item dataField="FirstName"></dxi-item>
-          <dxi-item dataField="LastName"></dxi-item>
-          <dxi-item dataField="Prefix"></dxi-item>
-          <dxi-item dataField="BirthDate"></dxi-item>
-          <dxi-item dataField="Position"></dxi-item>
-          <dxi-item dataField="HireDate"></dxi-item>
-          <dxi-item
+      <dxo-data-grid-form [customizeItem]="customizeItem">
+        <dxi-data-grid-item itemType="group" [colCount]="2" [colSpan]="2">
+          <dxi-data-grid-item dataField="FirstName"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="LastName"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="Prefix"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="BirthDate"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="Position"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="HireDate"></dxi-data-grid-item>
+          <dxi-data-grid-item
             dataField="Notes"
             editorType="dxTextArea"
             [colSpan]="2"
             [editorOptions]="notesEditorProperties"
           >
-          </dxi-item>
-        </dxi-item>
-        <dxi-item dataField="AddressRequired" [colSpan]="2">
-          <dxo-label location="left"></dxo-label>
-        </dxi-item>
-        <dxi-item
+          </dxi-data-grid-item>
+        </dxi-data-grid-item>
+        <dxi-data-grid-item dataField="AddressRequired" [colSpan]="2">
+          <dxo-data-grid-label location="left"></dxo-data-grid-label>
+        </dxi-data-grid-item>
+        <dxi-data-grid-item
           itemType="group"
           caption="Home Address"
           [colCount]="2"
           [colSpan]="2"
         >
-          <dxi-item dataField="StateID"></dxi-item>
-          <dxi-item dataField="Address"></dxi-item>
-        </dxi-item>
-      </dxo-form>
+          <dxi-data-grid-item dataField="StateID"></dxi-data-grid-item>
+          <dxi-data-grid-item dataField="Address"></dxi-data-grid-item>
+        </dxi-data-grid-item>
+      </dxo-data-grid-form>
     </dxo-data-grid-editing>
     <dxi-data-grid-column dataField="Prefix" caption="Title" [width]="70">
     </dxi-data-grid-column>
